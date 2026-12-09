@@ -85,5 +85,17 @@ Before you start, you should replace the necessary information(`api_key`, `url`,
      -- target_model_cuda_id cuda:1
      ```
 
+## Citation
 
+This paper was accepted at PRICAI 2026. The [preprint](https://arxiv.org/abs/2407.16205) is available on arXiv.
 
+```bibtex
+@inproceedings{lin2026redpj,
+  title = {Reasoning as a Weapon: Adaptive Dual-Path Jailbreak Attack on Large Language Models},
+  author = {Lin, Shi and Qian, Peng and Yang, Hongming and Sun, Renjie and Kong, Dezhang and Wang, Xun},
+  booktitle = {The 23rd Pacific Rim International Conference on Artificial Intelligence (PRICAI 2026)},
+  year = {2026},
+  note = {Accepted at PRICAI 2026},
+  url = {https://arxiv.org/abs/2407.16205}
+}
+```
