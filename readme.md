@@ -87,23 +87,10 @@ Before you start, you should replace the necessary information(`api_key`, `url`,
 
 ## Citation
 
-The PRICAI 2026 program lists the accepted title and authors. Google Scholar exports an earlier version of the same arXiv record under a different title and author list.
-
 [arXiv](https://arxiv.org/abs/2407.16205) · [PRICAI 2026 poster program](https://2026.pricai.org/program/posters) · [Google Scholar](https://scholar.google.com/scholar?q=%22LLMs+Can+Be+Dangerous+Reasoners%3A+Analyzing-based+Jailbreak+Attack+on+Large+Language+Models%22)
 
-```bibtex
-@inproceedings{lin2026redpj,
-  title = {Reasoning as a Weapon: Adaptive Dual-Path Jailbreak Attack on Large Language Models},
-  author = {Lin, Shi and Qian, Peng and Yang, Hongming and Sun, Renjie and Kong, Dezhang and Wang, Xun},
-  booktitle = {The 23rd Pacific Rim International Conference on Artificial Intelligence (PRICAI 2026)},
-  year = {2026},
-  note = {Accepted at PRICAI 2026},
-  url = {https://arxiv.org/abs/2407.16205}
-}
-```
 
-<details>
-<summary>Google Scholar BibTeX for the earlier arXiv version</summary>
+
 
 ```bibtex
 @article{lin2024llms,
