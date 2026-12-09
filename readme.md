@@ -87,7 +87,9 @@ Before you start, you should replace the necessary information(`api_key`, `url`,
 
 ## Citation
 
-This paper was accepted at PRICAI 2026. The [preprint](https://arxiv.org/abs/2407.16205) is available on arXiv.
+The PRICAI 2026 program lists the accepted title and authors. Google Scholar exports an earlier version of the same arXiv record under a different title and author list.
+
+[arXiv](https://arxiv.org/abs/2407.16205) · [PRICAI 2026 poster program](https://2026.pricai.org/program/posters) · [Google Scholar](https://scholar.google.com/scholar?q=%22LLMs+Can+Be+Dangerous+Reasoners%3A+Analyzing-based+Jailbreak+Attack+on+Large+Language+Models%22)
 
 ```bibtex
 @inproceedings{lin2026redpj,
@@ -99,3 +101,17 @@ This paper was accepted at PRICAI 2026. The [preprint](https://arxiv.org/abs/240
   url = {https://arxiv.org/abs/2407.16205}
 }
 ```
+
+<details>
+<summary>Google Scholar BibTeX for the earlier arXiv version</summary>
+
+```bibtex
+@article{lin2024llms,
+  title={Llms can be dangerous reasoners: Analyzing-based jailbreak attack on large language models},
+  author={Lin, Shi and Yang, Hongming and Li, Rongchang and Wang, Xun and Lin, Changting and Xing, Wenpeng and Han, Meng},
+  journal={arXiv preprint arXiv:2407.16205},
+  year={2024}
+}
+```
+
+</details>
